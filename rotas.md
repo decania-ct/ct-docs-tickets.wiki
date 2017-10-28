@@ -1,0 +1,29 @@
+### Rotas
+#### Operação da aplicação
+- [GET /status/live](get_statuslive)
+- [GET /status/ready](get_statusready)
+
+#### Manipulação de recebedores de tokens
+- [GET /receivers](get_receivers)
+- [POST /receivers](post_receivers)
+
+#### Manipulação de dados de clientes
+- [POST /clients/token](post_clientstoken)
+- [GET /clients](get_clients)
+- [POST /clients](post_clients)
+- [PUT /clients/:id](put_clientsid)
+
+#### Manipulação de dados do usuário
+- [POST /users/token](post_userstoken)
+- [GET /users](get_users)
+- [PUT /users/:id](put_usersid)
+
+#### Manipulação de dados de atendimentos
+- [GET /queues](get_queues)
+- [POST /queues](post_queues)
+- [GET /queues/:id](get_queuesid)
+- [POST /queues/:id](post_queuesid)
+- [PUT /queues/:id](put_queuesid)
+- [GET /queues/:id/tickets](post_queuesidtickets)
+- [POST /queues/:id/tickets](post_queuesidtickets)
+- [PUT /:queue_id/tickets/:ticket_id](put_queuesidticketsid)
