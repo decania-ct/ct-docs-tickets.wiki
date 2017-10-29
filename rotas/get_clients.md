@@ -4,7 +4,6 @@ Essa rota lista os clientes manualmente cadastrados no sistema.
 
 Essa rota é autenticada e necessita de um JWT com permissão `client` ou `client.read`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
-
 Exemplo:
 
 ```
@@ -24,5 +23,16 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < X-Request-Id: d2117e7c-e692-4aae-9c29-4efdde7b57d4
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
-[]
+[
+	{
+		"ID":1,
+		"CreatedAt":"2017-10-29T10:14:05-02:00",
+		"UpdatedAt":"2017-10-29T10:14:05-02:00",
+		"DeletedAt":null,
+		"ExpireAt":"0001-01-01T00:00:00Z",
+		"client_id":"11626043794",
+		"Active":true,
+		"type":"Aluno Autorizado"
+	}
+]
 ```
