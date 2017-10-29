@@ -2,6 +2,7 @@
 #### Operação da aplicação
 - [GET /status/live](get_statuslive)
 - [GET /status/ready](get_statusready)
+- [GET /status/token](get_statustoken)
 
 #### Manipulação de recebedores de tokens
 - [GET /receivers](get_receivers)
@@ -11,11 +12,11 @@
 - [POST /clients/token](post_clientstoken)
 - [GET /clients](get_clients)
 - [POST /clients](post_clients)
-- [PUT /clients/:id](put_clientsid)
 
 #### Manipulação de dados do usuário
 - [POST /users/token](post_userstoken)
 - [GET /users](get_users)
+- [POST /users](post_users)
 - [PUT /users/:id](put_usersid)
 
 #### Manipulação de dados de atendimentos
