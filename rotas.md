@@ -18,6 +18,7 @@
 - [GET /users](get_users)
 - [POST /users](post_users)
 - [PUT /users/:id](put_usersid)
+- [GET /users/:id/devices](get_usersiddevices)
 
 #### Manipulação de dados de atendimentos
 - [GET /queues](get_queues)
