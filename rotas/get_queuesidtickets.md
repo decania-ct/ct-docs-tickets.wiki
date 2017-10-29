@@ -10,8 +10,8 @@ Os atributos retornados de cada ticket são:
 - **status**: estado do ticket
 - **type**: tipo de usuário (vindo do SIGA)
 - **user_id**: identificaçõa do usuário
-- **date_created**: data e hora que a fila foi criada
-- **date_modified**: data e hora da última modificação na fila
+- **date_created**: data e hora que o ticket foi criada
+- **date_modified**: data e hora da última modificação no ticket
 
 Essa rota suporta alguns parâmetros para filtragem dos resultados:
 - **before**: exibe os tickets a partir de `before` minutes atrás de agora
