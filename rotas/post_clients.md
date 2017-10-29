@@ -6,10 +6,10 @@ Os atributos que tem que ser envidos são:
 - **client_id**: identificação do cliente para ser utilizada no sistema
 - **type**: classificação do cliente no sistema
 
-Essa rota é autenticada e necessita de um JWT com permissão `client` ou `client.create`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
-
 Os atributos retornados são:
 - **id**: é uma idenficação única para esse cliente no sistema
+
+Essa rota é autenticada e necessita de um JWT com permissão `client` ou `client.create`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
 Exemplo:
 ```
