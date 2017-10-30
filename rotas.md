@@ -1,4 +1,5 @@
 ### Rotas
+
 #### Operação da aplicação
 - [GET /status/live](get_statuslive)
 - [GET /status/ready](get_statusready)
@@ -19,6 +20,7 @@
 - [POST /users](post_users)
 - [PUT /users/:id](put_usersid)
 - [GET /users/:id/devices](get_usersiddevices)
+- [PUT /users/:id/devices/:id](put_usersiddevicesid)
 
 #### Manipulação de dados de atendimentos
 - [GET /queues](get_queues)
