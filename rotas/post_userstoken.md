@@ -8,7 +8,7 @@ Os atributos que tem que ser envidos são:
 - **mail**: identificação do usuário
 - **password**: credencial do usuário
 
-Para utilizar essa rota, o dispositivo do usuário deve ser previamente cadastrado ou após o uso, o mesmo deve ser aprovado por um usuário com as permissões `device`, `device.update` ou `device.update.verify`.
+Para utilizar essa rota, o dispositivo do usuário deve ser previamente cadastrado ou após o uso, o mesmo deve ser aprovado por um usuário com as permissões `user`, `user.device` ou `user.device.update` (veja mais informações [aqui](put_usersiddevicesid)).
 
 Exemplo:
 ```
