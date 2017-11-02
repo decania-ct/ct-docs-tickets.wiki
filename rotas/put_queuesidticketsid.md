@@ -5,7 +5,7 @@ Rota que atualiza o estado de um ticket.
 Os atributos que podem ser modificados são:
 - **status**: indica o estado de um ticket
 
-Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tickets` ou `queue.tickets.update`. Adicionalmente, caso a permissão seja `queue.tickets.update.cancel` o usuário deve enviar o header `X-CAPTCHA` com o valor do Google ReCaptcha nele. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
+Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tickets`, `queue.tickets.update` ou `queue.tickets.update.cancel`. Adicionalmente, caso a permissão seja `queue.tickets.update.cancel.validated` o usuário deve enviar o header `X-CAPTCHA` com o valor do Google ReCaptcha nele. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
 ##### Exemplos
 
@@ -51,7 +51,7 @@ $  curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGc
 }
 ```
 
-###### Exemplo de cancelamento com permissão `queue.tickets.update` 
+###### Exemplo de cancelamento com permissão `queue.tickets.update` (poderia ser a `queue.tickets.update.cancel`)
 ```
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWVJdLCJhdWQiOiJlWkdnVXkyeWNTUTpBUEE5MWJHYWF5cWFjNFBBc090T0ZnSjdib1VMai1LUHBLQVlVV2JmbmROWkNyS1FwLVpyN253aWN0dWJqbXM1Q0NrWlg0cDBCVGZVcUlPNzBCZmJpalBlR1FScVJkTnVQZ1h6Vms2Q0l4WUM5eUNEVTNYUnNWVWdNQlB4eDBvT280WlhaSENKb0tfRCIsImV4cCI6MTUwOTQ5MDkxMywianRpIjoiMzcxMDM2MzEtOGRjYy00ZDBhLTk1MTMtYWU3ZGU3YWI2MDgwIiwiaWF0IjoxNTA5MjMxNzEzLCJpc3MiOiJ0aWNrZXRzLXNlcnZlciIsIm5iZiI6MTUwOTIzMTcxM30.-16PGiVp0PiAcYXH-EQwWV9ZcFQNZlIB7uWdSnjTsZc" -X PUT -d '
 {
@@ -94,9 +94,9 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 }
 ```
 
-Exemplo de cancelamento com a permissão `queue.tickets.update.cancel`:
+Exemplo de cancelamento com a permissão `queue.tickets.update.cancel.validated`:
 ```
-$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnVwZGF0ZS5jYW5jZWwiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk1MDUzMTMsImp0aSI6IjM4ZTNhZjAwLTJiZjItNGU4Yi04YWMxLTIyNGUyYWY3MTIxOCIsImlhdCI6MTUwOTI0NjExMywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyNDYxMTN9.C24Jw5Knrvt9NlDIpQubZ8JqKfJSrahSf9Xf2QKtLTE" -X PUT -d '
+$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnVwZGF0ZS5jYW5jZWwudmFsaWRhdGVkIl0sImF1ZCI6ImVaR2dVeTJ5Y1NROkFQQTkxYkdhYXlxYWM0UEFzT3RPRmdKN2JvVUxqLUtQcEtBWVVXYmZuZE5aQ3JLUXAtWnI3bndpY3R1YmptczVDQ2taWDRwMEJUZlVxSU83MEJmYmlqUGVHUVJxUmROdVBnWHpWazZDSXhZQzl5Q0RVM1hSc1ZVZ01CUHh4MG9PbzRaWFpIQ0pvS19EIiwiZXhwIjoxNTA5OTA2NjgwLCJqdGkiOiJkMmJlZjFlNS1iZDkyLTRlMzMtOWY3ZC0yY2MwYmE2NTk4YWQiLCJpYXQiOjE1MDk2NDc0ODAsImlzcyI6InRpY2tldHMtc2VydmVyIiwibmJmIjoxNTA5NjQ3NDgwLCJzdWIiOiJleGFtcGxlQGV4YW1wbGUuY29tIn0.MhWwv6-jIasE9MoS8DqY4aBa8jY5VgbNylfADNw_Zsw" -X PUT -d '
 {
 	"status":"CANCELED",
 	"cancel_token": "7663aad4-0c58-4c36-bdde-3f814a4903d7"
@@ -108,7 +108,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 > User-Agent: curl/7.43.0
 > Accept: */*
 > Content-Type: application/json
-> Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnVwZGF0ZS5jYW5jZWwiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk1MDUzMTMsImp0aSI6IjM4ZTNhZjAwLTJiZjItNGU4Yi04YWMxLTIyNGUyYWY3MTIxOCIsImlhdCI6MTUwOTI0NjExMywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyNDYxMTN9.C24Jw5Knrvt9NlDIpQubZ8JqKfJSrahSf9Xf2QKtLTE
+> Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnVwZGF0ZS5jYW5jZWwudmFsaWRhdGVkIl0sImF1ZCI6ImVaR2dVeTJ5Y1NROkFQQTkxYkdhYXlxYWM0UEFzT3RPRmdKN2JvVUxqLUtQcEtBWVVXYmZuZE5aQ3JLUXAtWnI3bndpY3R1YmptczVDQ2taWDRwMEJUZlVxSU83MEJmYmlqUGVHUVJxUmROdVBnWHpWazZDSXhZQzl5Q0RVM1hSc1ZVZ01CUHh4MG9PbzRaWFpIQ0pvS19EIiwiZXhwIjoxNTA5OTA2NjgwLCJqdGkiOiJkMmJlZjFlNS1iZDkyLTRlMzMtOWY3ZC0yY2MwYmE2NTk4YWQiLCJpYXQiOjE1MDk2NDc0ODAsImlzcyI6InRpY2tldHMtc2VydmVyIiwibmJmIjoxNTA5NjQ3NDgwLCJzdWIiOiJleGFtcGxlQGV4YW1wbGUuY29tIn0.MhWwv6-jIasE9MoS8DqY4aBa8jY5VgbNylfADNw_Zsw
 > X-CAPTCHA: opa123
 > Content-Length: 80
 > 
