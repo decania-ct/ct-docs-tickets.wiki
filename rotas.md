@@ -31,3 +31,4 @@
 - [GET /queues/:id/tickets](get_queuesidtickets)
 - [POST /queues/:id/tickets](post_queuesidtickets)
 - [PUT /queues/:id/tickets/:user_id](put_queuesidticketsid)
+- [GET /queues/:id/tickets/:user_id](get_queuesidticketsid)
