@@ -32,3 +32,6 @@
 - [POST /queues/:id/tickets](post_queuesidtickets)
 - [PUT /queues/:id/tickets/:user_id](put_queuesidticketsid)
 - [GET /queues/:id/tickets/:user_id](get_queuesidticketsid)
+
+#### Manipulação de dispositivos
+- [POST /devices](post_devices)
