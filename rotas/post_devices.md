@@ -26,19 +26,13 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < Content-Type: application/json; charset=UTF-8
 < X-Request-Id: dc8e6a9a-6e3b-40aa-92d7-a8eae2d11095
 < Date: Sun, 05 Nov 2017 01:33:08 GMT
-< Content-Length: 258
+< Content-Length: 137
 < 
 * Connection #0 to host localhost left intact
 {
     "device": {
-        "CreatedAt": "0001-01-01T00:00:00Z",
-        "DeletedAt": null,
-        "ID": 0,
-        "UpdatedAt": "0001-01-01T00:00:00Z",
-        "client_id": "858e0d95-9f55-4c40-8795-ecbb4d6c99c0",
-        "client_secret": "d727ebdf-43a0-4258-9cfb-b3f503364857",
-        "name": "",
-        "permissions": []
+        "client_id": "ad489559-6426-4190-b250-6772bca4f7e9",
+        "client_secret": "2c02361b-0b3c-4314-bb51-ccba4aa3c421"
     },
     "result": "success"
 }
@@ -61,19 +55,13 @@ $  curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGc
 < Content-Type: application/json; charset=UTF-8
 < X-Request-Id: d955e69b-daf6-47f7-8fac-6be0b0c8f1b2
 < Date: Sun, 05 Nov 2017 01:45:05 GMT
-< Content-Length: 258
+< Content-Length: 137
 < 
 * Connection #0 to host localhost left intact
 {
     "device": {
-        "CreatedAt": "0001-01-01T00:00:00Z",
-        "DeletedAt": null,
-        "ID": 0,
-        "UpdatedAt": "0001-01-01T00:00:00Z",
-        "client_id": "7d27b417-7574-4696-be85-3927b4da86a2",
-        "client_secret": "ad5c5026-47c3-4025-ae94-aaaf4be6767c",
-        "name": "",
-        "permissions": []
+        "client_id": "ad489559-6426-4190-b250-6772bca4f7e9",
+        "client_secret": "2c02361b-0b3c-4314-bb51-ccba4aa3c421"
     },
     "result": "success"
 }
