@@ -5,6 +5,7 @@ Rota que edita os dispositivos com base no seu client_id.
 Os atributos que podem ser modificados são:
 - **permissions**: é uma lista com as permissões do dispositivo
 - **name**: nome do dispositivo para facilitar sua localização
+- **queue_id**: Identificação do atendimento que o dispositivo pode estar associado
 
 Essa rota é autenticada e necessita de um JWT com permissão `device` ou `device.update`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
