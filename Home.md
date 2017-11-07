@@ -16,3 +16,6 @@ Os possíveis próximos passos incluem:
 - [Arquitetura do sistema](arquitetura)
 - [Instalação e configuração do sistema](instalacao)
 - [Rotas de acesso](rotas)
+
+### Entidades do sistema:
+- [Dispositivos](dispositivos)
