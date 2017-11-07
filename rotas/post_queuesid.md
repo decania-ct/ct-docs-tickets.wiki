@@ -42,7 +42,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
     "result": "success",
     "ticket": {
         "cancel_token": "e8973596-8148-432d-a6fd-f96ae9b7827c",
-        "date_allocated": "2017-10-28 22:00:00 +0000 UTC",
+        "date_allocated": "2017-10-28T20:00:00-02:00",
         "message": "N\u00e3o deixe de conferir atrav\u00e9s da busca se est\u00e1 tudo certo com seu agendamento."
     }
 }
