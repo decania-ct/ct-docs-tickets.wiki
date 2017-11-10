@@ -7,6 +7,7 @@ Os atributos que tem que ser envidos são:
 - **date_requested**: data no qual o usuário deseja ser atendido, caso não esteja disponível, um horário posterior será fornecido
 
 Os atributos retornados são:
+- **ticket.id_ticket**: é uma idenficação única gerada pela aplicação para possibilitar a identificação de um ticket em um atendimento
 - **ticket.cancel_token**: é uma idenficação única gerada pela aplicação para possibilitar o cancelamento de um ticket
 - **ticket.date_allocated**: é a data que foi alocada para o atendimento
 - **ticket.message**: mensagem informativa relativa ao pedido realizado
@@ -41,6 +42,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 {
     "result": "success",
     "ticket": {
+		"id_ticket": 98767,
         "cancel_token": "e8973596-8148-432d-a6fd-f96ae9b7827c",
         "date_allocated": "2017-10-28T20:00:00-02:00",
         "message": "N\u00e3o deixe de conferir atrav\u00e9s da busca se est\u00e1 tudo certo com seu agendamento."
