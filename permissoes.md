@@ -31,3 +31,44 @@ Avançando um pouco, temos um outro conjunto de permissões, as permissões `que
 De forma semelhante a permissão `queue.tickets.schedule` e `queue.tickets.schedule.validated` atua da mesma maneira, essas permissões estão relacionadas a permissão de um usuário ou cliente agendar tickets em uma fila de atendimento. A primeira permissão não necessita de uma validação do Google ReCaptcha, mas a segunda, com o atributo `validated` precisa que a mesma seja enviada.
 
 Para cada rota, em sua documentação, está presente as permissões que a mesma necessita.
+
+
+#### Todas as permissões do sistema
+
+```
+queue
+queue.create
+queue.delete
+queue.read
+queue.update
+queue.tickets
+queue.tickets.create
+queue.tickets.read
+queue.tickets.update
+queue.tickets.update.cancel
+queue.tickets.update.cancel.validated
+queue.tickets.schedule
+queue.tickets.schedule.validated
+queue.tickets.search
+queue.tickets.search.validated
+receiver
+receiver.read
+receiver.create
+receiver.delete
+client
+client.read
+client.create
+user
+user.read
+user.update
+user.device
+user.device.read
+user.device.update
+user.device.update.verify
+device
+device.create
+device.create.validated
+device.read
+device.update
+device.token
+```
