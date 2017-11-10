@@ -42,7 +42,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
     "result": "success",
     "tickets": [
         {
-            "cancel_token": "7ff0a8df-5c0b-46dc-bf33-6f28ae84af76",
             "date_allocated": "2017-10-29T00:25:00Z",
             "date_billed": "0001-01-01T00:00:00Z",
             "date_canceled": "0001-01-01T00:00:00Z",

@@ -28,7 +28,6 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
     "result": "success",
     "tickets": [
         {
-            "cancel_token": "7ff0a8df-5c0b-46dc-bf33-6f28ae84af76",
             "date_allocated": "2017-10-29T00:25:00-02:00",
             "date_billed": "0001-01-01T00:00:00Z",
             "date_canceled": "0001-01-01T00:00:00Z",
@@ -44,7 +43,6 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
             "user_id": "11626043795"
         },
         {
-            "cancel_token": "7663aad4-0c58-4c36-bdde-3f814a4903d7",
             "date_allocated": "2017-10-29T00:52:00-02:00",
             "date_billed": "0001-01-01T00:00:00Z",
             "date_canceled": "0001-01-01T00:00:00Z",
