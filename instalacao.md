@@ -41,6 +41,9 @@ export CONFIG_QUEUE_STATUS='PRIVATE,OPEN,CLOSED'
 export CONFIG_QUEUE_TYPE='ALMOÇO,JANTAR'
 export CONFIG_QUEUE_TICKET_STATUS='PENDING,CANCELED,BILLED,CLOSED,NOT_BILLED'
 export CONFIG_RECEIVER_ENGINE='FCM'
+
+# Configurações das opções de tipos para um dispositivo
+export CONFIG_DEVICE_TYPE='TELAO,TOTEM'
 ```
 
 Para executar o sistema (após exportar as variáveis de ambiente), basta executar:
