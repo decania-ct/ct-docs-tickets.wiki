@@ -20,3 +20,4 @@ Os possíveis próximos passos incluem:
 
 ### Entidades do sistema:
 - [Dispositivos](dispositivos)
+- [Permissões](permissoes)
