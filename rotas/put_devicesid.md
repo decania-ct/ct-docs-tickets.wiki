@@ -6,6 +6,8 @@ Os atributos que podem ser modificados são:
 - **permissions**: é uma lista com as permissões do dispositivo
 - **name**: nome do dispositivo para facilitar sua localização
 - **queue_id**: Identificação do atendimento que o dispositivo pode estar associado
+- **ou**: unidade organizacional onde o dispositivo está instalado
+- **type**: tipo de dispositivo (TELAO ou TOTEN), apenas para ser utilizado na seleção da interface de admin
 
 Essa rota é autenticada e necessita de um JWT com permissão `device` ou `device.update`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
@@ -39,6 +41,9 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
     "UpdatedAt": "2017-11-05T00:36:15.136743381-02:00",
     "client_id": "ad489559-6426-4190-b250-6772bca4f7e9",
     "name": "TV do corredor",
+    "ou": "",
+    "type": "",
+    "queue_id": 0,
     "permissions": [
         "queue.tickets.schedule"
     ]
@@ -74,6 +79,9 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
     "UpdatedAt": "2017-11-05T00:39:50.534536292-02:00",
     "client_id": "ad489559-6426-4190-b250-6772bca4f7e9",
     "name": "TV do corredor",
+    "ou": "",
+    "type": "",
+    "queue_id": 0,
     "permissions": [
         "queuesqueue.tickets.schedule",
         "queue.tickets.search",

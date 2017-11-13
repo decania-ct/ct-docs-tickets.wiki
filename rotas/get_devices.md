@@ -32,6 +32,9 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "UpdatedAt": "2017-11-05T00:06:00-02:00",
         "client_id": "ad489559-6426-4190-b250-6772bca4f7e9",
         "name": "",
+        "ou": "CT",
+        "type": "TELAO",
+        "queue_id": 10,
         "permissions": [
             "queue.tickets.schedule"
         ]
