@@ -34,3 +34,11 @@ $ curl -v -X POST -H "Content-Type: application/json" -d '
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {"result":"success"}
 ```
+
+##### Formato da mensagem enviada via Firebase
+
+Essa rota envia para o dispositivo informado uma mensagem definida com os atributos:
+
+- **environment**: é o ambiente da API onde o token é válido (ex: dev ou prod)
+- **type**: é o tipo usado para identificar o formato da notificação (nesse caso é o valor `jwt_token`)
+- **token**: é o valor do token que o dispositivo deve usar para se comunicar com a API

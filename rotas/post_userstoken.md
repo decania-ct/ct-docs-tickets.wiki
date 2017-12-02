@@ -103,3 +103,10 @@ $ curl -v -X POST -H "Content-Type: application/json" -d '
 }
 ```
 
+##### Formato da mensagem enviada via Firebase
+
+Essa rota envia para o dispositivo informado uma mensagem definida com os atributos:
+
+- **token**: é o valor do token que o dispositivo deve usar para se comunicar com a API em nome do usuário
+- **environment**: é o ambiente da API onde o token é válido (ex: dev ou prod)
+- **type**: é o tipo usado para identificar o formato da notificação (nesse caso é o valor `jwt_token`)

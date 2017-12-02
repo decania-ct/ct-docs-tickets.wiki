@@ -1,6 +1,6 @@
 #### PUT /queues/:id/tickets/:user_id
 
-Rota que atualiza o estado de um ticket.
+Rota que atualiza o estado de um ticket. Essa rota também envia uma notificação para o dispositivo do usuário uma vez que o status do ticket tenha sido alterado, informando o novo status.
 
 Os atributos que podem ser modificados são:
 - **status**: indica o estado de um ticket
@@ -138,4 +138,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 }
 ```
 
+##### Formato da mensagem enviada via Firebase
 
+Essa rota envia para o dispositivo utilizado pelo usuário ao solicitar o ticker uma mensagem definida com os atributos:
+
+- **environment**: é o ambiente da API onde o token é válido (ex: dev ou prod)
+- **type**: é o tipo usado para identificar o formato da notificação (nesse caso é o valor `ticket_status_updated`)
+- **status**: novo status do ticket após atualização
