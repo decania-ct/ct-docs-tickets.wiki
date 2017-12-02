@@ -25,60 +25,55 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < HTTP/1.1 200 OK
 < Content-Length: 1211
 < Content-Type: application/json; charset=UTF-8
-< Date: Sat, 28 Oct 2017 14:34:12 GMT
+< Date: Sat, 02 Dec 2017 14:34:12 GMT
 < X-Request-Id: 836b7a29-48e9-429e-b26d-b611c0f8b9e4
 <
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 [
     {
-        "capacity": 5,
-        "created_tickets": 105,
-        "date_created": "2017-10-28T01:39:32Z",
+        "billed_tickets": 1,
+        "canceled_tickets": 0,
+        "capacity": 1,
+        "closed_tickets": 0,
+        "created_tickets": 546,
+        "date_created": "2017-12-02T14:51:00-02:00",
         "date_deleted": "0001-01-01T00:00:00Z",
-        "date_end": "2017-10-28T01:59:00Z",
-        "date_modified": "2017-10-28T01:39:32Z",
-        "date_open": "2017-10-28T01:39:00Z",
-        "date_start": "2017-10-28T01:39:00Z",
+        "date_end": "2017-12-02T23:55:00-02:00",
+        "date_modified": "2017-12-02T14:51:00-02:00",
+        "date_open": "2017-12-02T14:50:00-02:00",
+        "date_start": "2017-12-02T14:50:00-02:00",
         "delay": 0,
-        "description": "dsakl;kdl;as\ndsak;ldkl;as\nweqe\nqwqwee\nwqeqwe\neqw\ne\nqwe\nqwe",
-        "id_queues": 1,
+        "description": "Teste",
+        "expired_tickets": 0,
+        "id_queues": 2017,
+        "issued_tickets": 2,
         "ou": "CT",
         "qtd": 5000,
         "status": "OPEN",
+        "tolerance": 0,
         "type": "ALMO\u00c7O"
     },
     {
+        "billed_tickets": 0,
+        "canceled_tickets": 0,
         "capacity": 1,
-        "created_tickets": 1379,
-        "date_created": "2017-10-28T02:01:48Z",
+        "closed_tickets": 0,
+        "created_tickets": 376,
+        "date_created": "2017-12-02T17:41:39-02:00",
         "date_deleted": "0001-01-01T00:00:00Z",
-        "date_end": "2017-10-29T00:59:00Z",
-        "date_modified": "2017-10-28T02:01:51Z",
-        "date_open": "2017-10-28T02:01:00Z",
-        "date_start": "2017-10-28T02:01:00Z",
+        "date_end": "2017-12-02T23:55:00-02:00",
+        "date_modified": "2017-12-02T17:41:39-02:00",
+        "date_open": "2017-12-02T17:40:00-02:00",
+        "date_start": "2017-12-02T17:40:00-02:00",
         "delay": 0,
-        "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 2,
+        "description": "Teste 2",
+        "expired_tickets": 0,
+        "id_queues": 2018,
+        "issued_tickets": 0,
         "ou": "CT",
         "qtd": 5000,
         "status": "OPEN",
-        "type": "ALMO\u00c7O"
-    },
-    {
-        "capacity": 1,
-        "created_tickets": 1379,
-        "date_created": "2017-10-28T02:01:51Z",
-        "date_deleted": "0001-01-01T00:00:00Z",
-        "date_end": "2017-10-29T00:59:00Z",
-        "date_modified": "2017-10-28T02:01:53Z",
-        "date_open": "2017-10-28T02:01:00Z",
-        "date_start": "2017-10-28T02:01:00Z",
-        "delay": 0,
-        "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 3,
-        "ou": "CT",
-        "qtd": 5000,
-        "status": "OPEN",
+        "tolerance": 10,
         "type": "ALMO\u00c7O"
     }
 ]
