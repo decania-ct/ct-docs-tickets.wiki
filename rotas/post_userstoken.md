@@ -107,6 +107,19 @@ $ curl -v -X POST -H "Content-Type: application/json" -d '
 
 Essa rota envia para o dispositivo informado uma mensagem definida com os atributos:
 
-- **token**: é o valor do token que o dispositivo deve usar para se comunicar com a API em nome do usuário
 - **environment**: é o ambiente da API onde o token é válido (ex: dev ou prod)
 - **type**: é o tipo usado para identificar o formato da notificação (nesse caso é o valor `jwt_token`)
+- **token**: é o valor do token que o dispositivo deve usar para se comunicar com a API em nome do usuário
+
+##### Autenticação de dispositivos através de intermediários
+
+Caso o dispositivo pelo qual o usuário está tentando autenticar esteja configurado com o para autenticar por confiança, uma notificação será enviada para os dispositivos já verificados do usuário. Essa notificação terá os seguintes atributos:
+
+- **environment**: é o ambiente da API onde o token é válido (ex: dev ou prod)
+- **type**: é o tipo usado para identificar o formato da notificação (nesse caso é o valor `second_factor`)
+- **timeout**: é o valor em segundos que a notificação tem que ser exibida para o usuário antes de ser cancelada
+- **accept_url**: é a URL que tem que ser acessada caso o usuário aceite a autenticação no dispositivo
+- **deny_url**: é a URL que tem que ser acessada caso o usuário não permita a autenticação no dispositivo
+- **mail**: é o email utilizado para login do usuário
+- **date**: é a data e hora (no formato `2017-12-02T17:40:00-02:00`) que a tentativa de autenticação foi feita
+- **location**: é uma string com informações sobre a localização da tentativa de autenticação
