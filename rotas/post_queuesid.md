@@ -12,6 +12,8 @@ Os atributos retornados são:
 - **ticket.date_allocated**: é a data que foi alocada para o atendimento
 - **ticket.message**: mensagem informativa relativa ao pedido realizado
 
+O conjunto dos atributos **user_id**, **id**, **ticket.id_ticket** formam uma chave que pode ser usada para identificar um ticket unicamente. Essa chave pode ser usada para gerar QRCodes para identificação rápida dos tickets. Um exemplo seria: `11626043793--1--98767`, onde `11626043793` é o **user_id**, `1` é o **id** do atendimento e `98767` é o **ticket.id_ticket**.
+
 Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tickets`,`queue.tickets.schedule` ou `queue.tickets.schedule.validated`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
 
