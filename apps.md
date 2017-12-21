@@ -9,4 +9,4 @@ Consiste no app utilizado pelos clientes do Restaurante Universitário
 ## RUAdmin
 
 Consiste no app utilizado pelos usuários (administradores) do Restaurante Universitário
-* [Android](https://mdjunior.github.io/ct-docs-tickets/ruadmin/android/)
+* [Android](https://mdjunior.github.io/ct-docs-tickets/ruadmin/android/index.html)
