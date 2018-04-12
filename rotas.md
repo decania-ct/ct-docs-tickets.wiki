@@ -36,5 +36,6 @@
 #### Manipulação de dispositivos
 - [POST /devices/token](post_devicestoken)
 - [GET /devices](get_devices)
+- [GET /devices/:id](get_devicesid)
 - [POST /devices](post_devices)
 - [PUT /devices/:id](put_devicesid)
