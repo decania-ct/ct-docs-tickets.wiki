@@ -1,6 +1,6 @@
 #### POST /queus/id/tickets
 
-Rota que cria um novo ticket na fila de atendimento. Essa rota é diferente da rota de agendamento, pois na rota de agendamento um ticket previamente existente (eles são criados no momento da criação da fila de atendimento) é alocado.
+Rota que cria um novo ticket na fila de atendimento. Essa rota é diferente da rota de agendamento, pois na rota de agendamento um ticket previamente existente (eles são criados no momento da criação da fila de atendimento) é alocado. Nessa rota o **user_id** é validado.
 
 Os atributos que tem que ser envidos são:
 - **user_id**: identificação do cliente para ser utilizada no sistema

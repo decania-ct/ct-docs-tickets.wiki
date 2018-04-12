@@ -1,6 +1,6 @@
 #### POST /queues/:id
 
-Rota que aloca um ticket em determinada fila.
+Rota que aloca um ticket em determinada fila. Nessa rota o **user_id** é validado.
 
 Os atributos que tem que ser envidos são:
 - **user_id**: identificação do usuário, por exemplo, CPF ou número do passaporte
