@@ -1,4 +1,4 @@
-#### PUT /queues/:id
+#### PUT /queues/:uid
 
 Rota que permite modificar atributos da fila.
 
@@ -22,10 +22,10 @@ Essa rota é autenticada e necessita de um JWT com permissão `queue` ou `queue.
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"description": "Corrigindo descricao da fila"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.173.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -49,10 +49,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"ou": "LETRAS"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -76,10 +76,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"status":"PRIVATE"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -103,10 +103,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"type": "Jantar"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -130,10 +130,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"capacity": 1
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -158,10 +158,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"delay": 5
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -184,10 +184,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 ###### Exemplo alterando `qtd`
 
 ```
-$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '{"qtd": 20}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '{"qtd": 20}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -212,10 +212,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '
 {
 	"date_open": "2017-10-28T19:00:00-02:00"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -237,10 +237,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 ###### Exemplo alterando `tolerance`
 
 ```
-$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '{"tolerance": 30}' 'ru-api-dev.t.ct.ufrj.br/queues/2'
+$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS51cGRhdGUiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODg0NzMsImp0aSI6ImQ5Mzk3ZTdjLThjNTEtNGE3MS04MDNlLTg5ZTA1MjM1MmY2MCIsImlhdCI6MTUwOTIyOTI3MywiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMjkyNzN9.Fe8m-J4aOpCIcGwSwev0wXMi20z4_7vVeJxtKQAG_3I" -X PUT -d '{"tolerance": 30}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/2 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
