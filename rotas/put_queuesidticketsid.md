@@ -1,4 +1,4 @@
-#### PUT /queues/:id/tickets/:user_id
+#### PUT /queues/:uid/tickets/:user_id
 
 Rota que atualiza o estado de um ticket. Essa rota também envia uma notificação para o dispositivo do usuário uma vez que o status do ticket tenha sido alterado, informando o novo status.
 
@@ -14,10 +14,10 @@ Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tic
 $  curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnVwZGF0ZSJdLCJhdWQiOiJlWkdnVXkyeWNTUTpBUEE5MWJHYWF5cWFjNFBBc090T0ZnSjdib1VMai1LUHBLQVlVV2JmbmROWkNyS1FwLVpyN253aWN0dWJqbXM1Q0NrWlg0cDBCVGZVcUlPNzBCZmJpalBlR1FScVJkTnVQZ1h6Vms2Q0l4WUM5eUNEVTNYUnNWVWdNQlB4eDBvT280WlhaSENKb0tfRCIsImV4cCI6MTUwOTQ5MDkxMywianRpIjoiMzcxMDM2MzEtOGRjYy00ZDBhLTk1MTMtYWU3ZGU3YWI2MDgwIiwiaWF0IjoxNTA5MjMxNzEzLCJpc3MiOiJ0aWNrZXRzLXNlcnZlciIsIm5iZiI6MTUwOTIzMTcxM30.-16PGiVp0PiAcYXH-EQwWV9ZcFQNZlIB7uWdSnjTsZc" -X PUT -d '
 {
 	"status":"BILLED"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets/11626043795'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795'
 *   Trying 146.164.173.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> PUT /queues/3/tickets/11626043795 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -34,9 +34,8 @@ $  curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGc
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {
-	"id_ticket":1382,
+	"uid": "E236C1D0-8985-4E11-8DAD-7197E7E3386B",
 	"user_id":"11626043795",
-	"queue_id":3,
 	"date_requested":"2017-10-29T00:00:00Z",
 	"date_created":"2017-10-28T02:01:51Z",
 	"date_modified":"2017-10-28T23:02:54.658658126Z",
@@ -57,10 +56,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 {
 	"status":"CANCELED",
 	"cancel_token": "7663aad4-0c58-4c36-bdde-3f814a4903d7"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets/11626043795'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> PUT /queues/3/tickets/11626043795 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -77,9 +76,8 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {
-	"id_ticket":1417,
+	"uid":"94174EF8-4BB3-4822-8836-275D8B18BA75",
 	"user_id":"11626043795",
-	"queue_id":3,
 	"date_requested":"2017-10-29T00:00:00Z",
 	"date_created":"2017-10-28T02:01:51Z",
 	"date_modified":"2017-10-29T02:56:17.059291997Z",
@@ -100,10 +98,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 {
 	"status":"CANCELED",
 	"cancel_token": "7663aad4-0c58-4c36-bdde-3f814a4903d7"
-}' -H 'X-CAPTCHA: opa123' 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets/11626043795'
+}' -H 'X-CAPTCHA: opa123' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795'
 *   Trying 146.164.173.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> PUT /queues/3/tickets/11626043795 HTTP/1.1
+> PUT /queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -121,9 +119,8 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {
-	"id_ticket":1417,
+	"uid":"E518E72A-880F-4F6D-A14F-22F562D07F7E",
 	"user_id":"11626043795",
-	"queue_id":3,
 	"date_requested":"2017-10-29T00:00:00Z",
 	"date_created":"2017-10-28T02:01:51Z",
 	"date_modified":"2017-10-29T03:06:48.305323639Z",
