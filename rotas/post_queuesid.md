@@ -1,4 +1,4 @@
-#### POST /queues/:id
+#### POST /queues/:uid
 
 Rota que aloca um ticket em determinada fila. Nessa rota o **user_id** é validado.
 
@@ -7,12 +7,12 @@ Os atributos que tem que ser envidos são:
 - **date_requested**: data no qual o usuário deseja ser atendido, caso não esteja disponível, um horário posterior será fornecido
 
 Os atributos retornados são:
-- **ticket.id_ticket**: é uma idenficação única gerada pela aplicação para possibilitar a identificação de um ticket em um atendimento
-- **ticket.cancel_token**: é uma idenficação única gerada pela aplicação para possibilitar o cancelamento de um ticket
+- **ticket.uid_ticket**: é uma identificação única gerada pela aplicação para possibilitar a identificação de um ticket em um atendimento
+- **ticket.cancel_token**: é uma identificação única gerada pela aplicação para possibilitar o cancelamento de um ticket
 - **ticket.date_allocated**: é a data que foi alocada para o atendimento
 - **ticket.message**: mensagem informativa relativa ao pedido realizado
 
-O conjunto dos atributos **user_id**, **id**, **ticket.id_ticket** formam uma chave que pode ser usada para identificar um ticket unicamente. Essa chave pode ser usada para gerar QRCodes para identificação rápida dos tickets. Um exemplo seria: `11626043793--1--98767`, onde `11626043793` é o **user_id**, `1` é o **id** do atendimento e `98767` é o **ticket.id_ticket**.
+O conjunto dos atributos **user_id**, **uid**, **ticket.uid_ticket** formam uma chave que pode ser usada para identificar um ticket unicamente. Essa chave pode ser usada para gerar QRCodes para identificação rápida dos tickets. Um exemplo seria: `11626043793--41A991AA-42B6-4795-AFB4-E1FBA7EE25EE--638224A2-91E4-41C1-8315-DF81EE7B35FD`, onde `11626043793` é o **user_id**, `41A991AA-42B6-4795-AFB4-E1FBA7EE25EE` é o **uid** do atendimento e `638224A2-91E4-41C1-8315-DF81EE7B35FD` é o **ticket.uid_ticket**.
 
 Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tickets`,`queue.tickets.schedule` ou `queue.tickets.schedule.validated`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
 
@@ -23,7 +23,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 > {
 > "user_id":"11626043795",
 > "date_requested":"2017-10-28T20:00:00-02:00"
-> }' 'ru-api-dev.t.ct.ufrj.br/queues/1'
+> }' 'ru-api-dev.t.ct.ufrj.br/queues/41A991AA-42B6-4795-AFB4-E1FBA7EE25EE'
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
 > POST /queues/1 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
@@ -44,7 +44,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 {
     "result": "success",
     "ticket": {
-		"id_ticket": 98767,
+	"uid_ticket": "638224A2-91E4-41C1-8315-DF81EE7B35FD",
         "cancel_token": "e8973596-8148-432d-a6fd-f96ae9b7827c",
         "date_allocated": "2017-10-28T20:00:00-02:00",
         "message": "N\u00e3o deixe de conferir atrav\u00e9s da busca se est\u00e1 tudo certo com seu agendamento."
