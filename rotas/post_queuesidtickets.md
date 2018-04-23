@@ -1,4 +1,4 @@
-#### POST /queus/id/tickets
+#### POST /queues/:uid/tickets
 
 Rota que cria um novo ticket na fila de atendimento. Essa rota é diferente da rota de agendamento, pois na rota de agendamento um ticket previamente existente (eles são criados no momento da criação da fila de atendimento) é alocado. Nessa rota o **user_id** é validado.
 
@@ -13,7 +13,7 @@ Os atributos retornados são:
 - **foto**: URI da foto (vinda do SIGA)
 - **status**: estado do ticket
 - **type**: tipo de usuário (vindo do SIGA)
-- **user_id**: identificaçõa do usuário
+- **user_id**: identificação do usuário
 - **date_created**: horário que a chamada foi realizada
 - **date_modified**: data e hora da última modificação no ticket (horário que a chamada foi realizada)
 
@@ -26,10 +26,10 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 {
 	"user_id":"11626043795",
 	"status":"BILLED"
-}' 'ru-api-dev.t.ct.ufrj.br/queues/5/tickets'
+}' 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets'
 *   Trying 146.164.71.4...
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> POST /queues/5/tickets HTTP/1.1
+> POST /queues/49509025-83ec-4488-b19a-648854084ab7/tickets HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -46,9 +46,8 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {
-	"id_ticket":22340,
+	"uid": "EBFE20A5-7753-4220-B54F-034A06546E7F",
 	"user_id":"11626043795",
-	"queue_id":5,
 	"date_requested":"2017-10-29T12:19:14.391970577Z",
 	"date_created":"2017-10-29T12:19:14.40619016Z",
 	"date_modified":"2017-10-29T12:19:14.40619016Z",
