@@ -25,13 +25,13 @@
 #### Manipulação de dados de atendimentos
 - [GET /queues](get_queues)
 - [POST /queues](post_queues)
-- [GET /queues/:id](get_queuesid)
-- [POST /queues/:id](post_queuesid)
-- [PUT /queues/:id](put_queuesid)
-- [GET /queues/:id/tickets](get_queuesidtickets)
-- [POST /queues/:id/tickets](post_queuesidtickets)
-- [PUT /queues/:id/tickets/:user_id](put_queuesidticketsid)
-- [GET /queues/:id/tickets/:user_id](get_queuesidticketsid)
+- [GET /queues/:uid](get_queuesid)
+- [POST /queues/:uid](post_queuesid)
+- [PUT /queues/:uid](put_queuesid)
+- [GET /queues/:uid/tickets](get_queuesidtickets)
+- [POST /queues/:uid/tickets](post_queuesidtickets)
+- [PUT /queues/:uid/tickets/:user_id](put_queuesidticketsid)
+- [GET /queues/:uid/tickets/:user_id](get_queuesidticketsid)
 
 #### Manipulação de dispositivos
 - [POST /devices/token](post_devicestoken)
