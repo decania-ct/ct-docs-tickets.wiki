@@ -31,6 +31,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 [
     {
+        "uid": "49509025-83ec-4488-b19a-648854084ab7",
         "billed_tickets": 1,
         "canceled_tickets": 0,
         "capacity": 1,
@@ -45,7 +46,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "delay": 0,
         "description": "Teste",
         "expired_tickets": 0,
-        "id_queues": 2017,
         "issued_tickets": 2,
         "ou": "CT",
         "qtd": 5000,
@@ -54,6 +54,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "type": "ALMO\u00c7O"
     },
     {
+        "uid": "49509025-99ec-4488-b19a-648854084cd0",
         "billed_tickets": 0,
         "canceled_tickets": 0,
         "capacity": 1,
@@ -68,7 +69,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "delay": 0,
         "description": "Teste 2",
         "expired_tickets": 0,
-        "id_queues": 2018,
         "issued_tickets": 0,
         "ou": "CT",
         "qtd": 5000,
@@ -103,6 +103,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 [
     {
+        "uid": "49509025-83ec-4488-b19a-648854084ab7",
         "capacity": 1,
         "created_tickets": 1379,
         "date_created": "2017-10-28T02:01:48Z",
@@ -113,13 +114,13 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "date_start": "2017-10-28T02:01:00Z",
         "delay": 0,
         "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 2,
         "ou": "CT",
         "qtd": 5000,
         "status": "OPEN",
         "type": "ALMO\u00c7O"
     },
     {
+        "uid": "49509025-99ec-4488-b19a-648854084cd0",
         "capacity": 1,
         "created_tickets": 1379,
         "date_created": "2017-10-28T02:01:51Z",
@@ -130,7 +131,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "date_start": "2017-10-28T02:01:00Z",
         "delay": 0,
         "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 3,
         "ou": "CT",
         "qtd": 5000,
         "status": "OPEN",
@@ -162,6 +162,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 [
     {
+        "uid": "49509025-83ec-4488-b19a-648854084ab7",
         "capacity": 1,
         "created_tickets": 1379,
         "date_created": "2017-10-28T02:01:48Z",
@@ -172,7 +173,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "date_start": "2017-10-28T02:01:00Z",
         "delay": 0,
         "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 2,
         "ou": "CT",
         "qtd": 5000,
         "statistics": [
@@ -269,6 +269,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "type": "ALMO\u00c7O"
     },
     {
+        "uid": "49509025-99ec-4488-b19a-648854084cd0",
         "capacity": 1,
         "created_tickets": 1379,
         "date_created": "2017-10-28T02:01:51Z",
@@ -279,7 +280,6 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
         "date_start": "2017-10-28T02:01:00Z",
         "delay": 0,
         "description": "aaa\nfdf\nfds\nfdsg\n\nrwe\nwq\nr\nwqeqwe\n",
-        "id_queues": 3,
         "ou": "CT",
         "qtd": 5000,
         "statistics": [
