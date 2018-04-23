@@ -1,4 +1,4 @@
-#### GET /queues/:id/tickets
+#### GET /queues/:uid/tickets
 
 Essa rota retorna os tickets cadastrados para determinada fila.
 
@@ -22,9 +22,9 @@ Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tic
 
 Exemplo:
 ```
-$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnJlYWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODk3NDksImp0aSI6IjAwMjk5ZmJlLWIwMTgtNDVkZi04YWI0LWY3OTM3MjExNzhhMSIsImlhdCI6MTUwOTIzMDU0OSwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMzA1NDl9.H_iMJquWvTfFjQC-zVZ9uPblDt3wP5dLJhNcs51JCb4" 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets'
+$ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnJlYWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODk3NDksImp0aSI6IjAwMjk5ZmJlLWIwMTgtNDVkZi04YWI0LWY3OTM3MjExNzhhMSIsImlhdCI6MTUwOTIzMDU0OSwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMzA1NDl9.H_iMJquWvTfFjQC-zVZ9uPblDt3wP5dLJhNcs51JCb4" 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets'
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> GET /queues/3/tickets HTTP/1.1
+> GET /queues/49509025-83ec-4488-b19a-648854084ab7/tickets HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -50,8 +50,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
             "date_modified": "2017-10-28T22:43:53Z",
             "date_requested": "2017-10-29T00:00:00Z",
             "foto": "https://sigadocker.ufrj.br:8090/86495CB8-92A4-FA37-00F3-E54B766CC7B7",
-            "id_ticket": 1382,
-            "queue_id": 3,
+            "uid": "7EAA9722-EE40-455F-8E7D-10FD959FAFC9",
             "status": "PENDING",
             "type": "Gradua\u00e7\u00e3o",
             "user_id": "11626043795"
@@ -62,9 +61,9 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 
 Exemplo com `before` e `after`
 ```
- curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnJlYWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODk3NDksImp0aSI6IjAwMjk5ZmJlLWIwMTgtNDVkZi04YWI0LWY3OTM3MjExNzhhMSIsImlhdCI6MTUwOTIzMDU0OSwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMzA1NDl9.H_iMJquWvTfFjQC-zVZ9uPblDt3wP5dLJhNcs51JCb4" 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets?after=10m&before=20m'
+ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnJlYWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk0ODk3NDksImp0aSI6IjAwMjk5ZmJlLWIwMTgtNDVkZi04YWI0LWY3OTM3MjExNzhhMSIsImlhdCI6MTUwOTIzMDU0OSwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDkyMzA1NDl9.H_iMJquWvTfFjQC-zVZ9uPblDt3wP5dLJhNcs51JCb4" 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets?after=10m&before=20m'
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.71.4) port 80 (#0)
-> GET /queues/3/tickets?after=10m HTTP/1.1
+> GET /queues/49509025-83ec-4488-b19a-648854084ab7/tickets?after=10m HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
