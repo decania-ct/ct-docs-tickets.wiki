@@ -15,7 +15,7 @@ Os atributos que tem que ser envidos são:
 - **tolerance**: é o número de minutos que um usuário que agendou tem de tolerância para ter seu status alterado. Depois desse tempo, seu status é automaticamente alterado para `EXPIRED`
 
 Os atributos retornados são:
-- **id**: é uma idenficação única gerada pela aplicação para identificar a fila
+- **uid**: é uma idenficação única gerada pela aplicação para identificar a fila
 - **tickets**: é a quantidade de tickets gerados para essa fila
 
 Essa rota é autenticada e necessita de um JWT com permissão `queue` ou `queue.create`. O JWT deve ser enviado no header `Authorization` com o schema `Bearer` conforme o exemplo a seguir.
@@ -53,7 +53,7 @@ $ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGci
 < 
 * Connection #0 to host ru-api-dev.t.ct.ufrj.br left intact
 {
-    "id": "4",
+    "uid": "49509025-99ec-4488-b19a-648854084cd0",
     "result": "success",
     "tickets": 242
 }
