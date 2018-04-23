@@ -1,4 +1,4 @@
-#### GET /queues/:id/tickets/:user_id
+#### GET /queues/:uid/tickets/:user_id
 
 Rota que busca os tickets de um cliente.
 
@@ -8,9 +8,9 @@ Essa rota é autenticada e necessita de um JWT com permissão `queue`,`queue.tic
 
 ###### Exemplo com permissão `queue.tickets.search`:
 ```
-curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnNlYXJjaCJdLCJhdWQiOiJlWkdnVXkyeWNTUTpBUEE5MWJHYWF5cWFjNFBBc090T0ZnSjdib1VMai1LUHBLQVlVV2JmbmROWkNyS1FwLVpyN253aWN0dWJqbXM1Q0NrWlg0cDBCVGZVcUlPNzBCZmJpalBlR1FScVJkTnVQZ1h6Vms2Q0l4WUM5eUNEVTNYUnNWVWdNQlB4eDBvT280WlhaSENKb0tfRCIsImV4cCI6MTUwOTkwNjkxMCwianRpIjoiNmQ5NTYyOTYtM2RjNC00NWFiLTg5YWEtM2FmMTljN2ViMTgxIiwiaWF0IjoxNTA5NjQ3NzEwLCJpc3MiOiJ0aWNrZXRzLXNlcnZlciIsIm5iZiI6MTUwOTY0NzcxMCwic3ViIjoiZXhhbXBsZUBleGFtcGxlLmNvbSJ9.mqsSFVjVgBkzPYcGZjb04TbzI1tb0JWGZ7Hawk0lLGs" 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets/11626043795'
+curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnNlYXJjaCJdLCJhdWQiOiJlWkdnVXkyeWNTUTpBUEE5MWJHYWF5cWFjNFBBc090T0ZnSjdib1VMai1LUHBLQVlVV2JmbmROWkNyS1FwLVpyN253aWN0dWJqbXM1Q0NrWlg0cDBCVGZVcUlPNzBCZmJpalBlR1FScVJkTnVQZ1h6Vms2Q0l4WUM5eUNEVTNYUnNWVWdNQlB4eDBvT280WlhaSENKb0tfRCIsImV4cCI6MTUwOTkwNjkxMCwianRpIjoiNmQ5NTYyOTYtM2RjNC00NWFiLTg5YWEtM2FmMTljN2ViMTgxIiwiaWF0IjoxNTA5NjQ3NzEwLCJpc3MiOiJ0aWNrZXRzLXNlcnZlciIsIm5iZiI6MTUwOTY0NzcxMCwic3ViIjoiZXhhbXBsZUBleGFtcGxlLmNvbSJ9.mqsSFVjVgBkzPYcGZjb04TbzI1tb0JWGZ7Hawk0lLGs" 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795'
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> GET /queues/3/tickets/11626043795 HTTP/1.1
+> GET /queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -36,8 +36,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
             "date_modified": "2017-10-28T23:02:55-02:00",
             "date_requested": "2017-10-29T00:00:00-02:00",
             "foto": "https://sigadocker.ufrj.br:8090/86495CB8-92A4-FA37-00F3-E54B766CC7B7",
-            "id_ticket": 1382,
-            "queue_id": 3,
+            "uid": "C01B55D1-212A-4820-8D22-8E4016DDE0F9",
             "status": "BILLED",
             "type": "Gradua\u00e7\u00e3o",
             "user_id": "11626043795"
@@ -51,8 +50,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
             "date_modified": "2017-10-29T03:06:48-02:00",
             "date_requested": "2017-10-29T00:00:00-02:00",
             "foto": "https://sigadocker.ufrj.br:8090/86495CB8-92A4-FA37-00F3-E54B766CC7B7",
-            "id_ticket": 1417,
-            "queue_id": 3,
+            "uid": "EF007E2C-0EA7-403D-82CE-DDC4AEBE9351",
             "status": "CANCELED",
             "type": "Gradua\u00e7\u00e3o",
             "user_id": "11626043795"
@@ -64,9 +62,9 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
 ###### Exemplo com permissão `queue.tickets.search.validated`:
 
 ```
-curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnNlYXJjaC52YWxpZGF0ZWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk5MDc1MDgsImp0aSI6IjE3N2ExOGUyLTk1YzItNGIwMy1iZmY1LWZlMDdiNWUwZjRkNiIsImlhdCI6MTUwOTY0ODMwOCwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDk2NDgzMDgsInN1YiI6ImV4YW1wbGVAZXhhbXBsZS5jb20ifQ.BPxB6qh9_yAWUWLjsfuwOPuSH2PN4eofhP5qa637Hw8" -H "X-CAPTCHA: opa123" 'ru-api-dev.t.ct.ufrj.br/queues/3/tickets/11626043795'
+curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwZXJtaXNzaW9ucyI6WyJxdWV1ZS50aWNrZXRzLnNlYXJjaC52YWxpZGF0ZWQiXSwiYXVkIjoiZVpHZ1V5MnljU1E6QVBBOTFiR2FheXFhYzRQQXNPdE9GZ0o3Ym9VTGotS1BwS0FZVVdiZm5kTlpDcktRcC1acjdud2ljdHViam1zNUNDa1pYNHAwQlRmVXFJTzcwQmZiaWpQZUdRUnFSZE51UGdYelZrNkNJeFlDOXlDRFUzWFJzVlVnTUJQeHgwb09vNFpYWkhDSm9LX0QiLCJleHAiOjE1MDk5MDc1MDgsImp0aSI6IjE3N2ExOGUyLTk1YzItNGIwMy1iZmY1LWZlMDdiNWUwZjRkNiIsImlhdCI6MTUwOTY0ODMwOCwiaXNzIjoidGlja2V0cy1zZXJ2ZXIiLCJuYmYiOjE1MDk2NDgzMDgsInN1YiI6ImV4YW1wbGVAZXhhbXBsZS5jb20ifQ.BPxB6qh9_yAWUWLjsfuwOPuSH2PN4eofhP5qa637Hw8" -H "X-CAPTCHA: opa123" 'ru-api-dev.t.ct.ufrj.br/queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795'
 * Connected to ru-api-dev.t.ct.ufrj.br (146.164.173.4) port 80 (#0)
-> GET /queues/3/tickets/11626043795 HTTP/1.1
+> GET /queues/49509025-83ec-4488-b19a-648854084ab7/tickets/11626043795 HTTP/1.1
 > Host: ru-api-dev.t.ct.ufrj.br
 > User-Agent: curl/7.43.0
 > Accept: */*
@@ -94,8 +92,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
             "date_modified": "2017-10-28T23:02:55-02:00",
             "date_requested": "2017-10-29T00:00:00-02:00",
             "foto": "https://sigadocker.ufrj.br:8090/86495CB8-92A4-FA37-00F3-E54B766CC7B7",
-            "id_ticket": 1382,
-            "queue_id": 3,
+            "uid": "C01B55D1-212A-4820-8D22-8E4016DDE0F9",
             "status": "BILLED",
             "type": "Gradua\u00e7\u00e3o",
             "user_id": "11626043795"
@@ -110,8 +107,7 @@ curl -v -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOi
             "date_modified": "2017-10-29T03:06:48-02:00",
             "date_requested": "2017-10-29T00:00:00-02:00",
             "foto": "https://sigadocker.ufrj.br:8090/86495CB8-92A4-FA37-00F3-E54B766CC7B7",
-            "id_ticket": 1417,
-            "queue_id": 3,
+            "uid": "EF007E2C-0EA7-403D-82CE-DDC4AEBE9351",
             "status": "CANCELED",
             "type": "Gradua\u00e7\u00e3o",
             "user_id": "11626043795"
