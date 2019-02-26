@@ -33,7 +33,6 @@ Um atendimento é uma estrutura de dados que contém informações gerais sobre 
 - [GET /queues](get_queues)
 - [POST /queues](post_queues)
 - [GET /queues/:uid](get_queuesid)
-- [POST /queues/:uid](post_queuesid)
 - [PUT /queues/:uid](put_queuesid)
 
 Referência: https://github.com/decania-ct/ct/blob/master/services/tickets/models/queue.go
