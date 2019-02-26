@@ -20,7 +20,7 @@ A entidade agendamento se refere a um registro de horário associado a um client
 ```
 
 #### Manipulação de dados de agendamentos
-- [POST /queues/:uid](post_queuesid)
+- [POST /queues/:uid](post_queuesid) - Detalhes sobre o significado de cada chave dentro da estrutura de dados.
 - [GET /queues/:uid/tickets](get_queuesidtickets)
 - [POST /queues/:uid/tickets](post_queuesidtickets)
 - [PUT /queues/:uid/tickets/:user_id](put_queuesidticketsid)
