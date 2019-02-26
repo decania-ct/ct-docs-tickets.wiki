@@ -19,5 +19,8 @@ Os possíveis próximos passos incluem:
 - [Documentação dos apps](apps)
 
 ### Entidades do sistema:
+- [Clientes](clientes)
+- [Atendimentos](queues)
+- [Agendamentos](tickets)
 - [Dispositivos](dispositivos)
 - [Permissões](permissoes)
