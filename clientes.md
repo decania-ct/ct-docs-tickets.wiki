@@ -19,9 +19,9 @@ A seguir, encontra-se no formato JSON a estrutura de dados utilizada para repres
 ```
 
 #### Rotas com manipulação de dados de clientes
-- [POST /clients/token](post_clientstoken)
+- [POST /clients](post_clients) - Detalhes sobre o significado de cada chave dentro da estrutura de dados.
 - [GET /clients](get_clients)
-- [POST /clients](post_clients)
+- [POST /clients/token](post_clientstoken)
 
 
 
