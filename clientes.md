@@ -7,6 +7,7 @@ A seguir, encontra-se no formato JSON a estrutura de dados utilizada para repres
 ```
 	{
 		"ID":1,
+		"UID":"1250963A-1A82-4240-9EA8-A3242552F631",
 		"CreatedAt":"2017-10-29T10:14:05-02:00",
 		"UpdatedAt":"2017-10-29T10:14:05-02:00",
 		"DeletedAt":null,
@@ -16,3 +17,5 @@ A seguir, encontra-se no formato JSON a estrutura de dados utilizada para repres
 		"type":"Aluno Autorizado"
 	}
 ```
+
+Referência: https://github.com/decania-ct/ct/blob/master/services/tickets/models/client.go
