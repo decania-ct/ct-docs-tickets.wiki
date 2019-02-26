@@ -30,8 +30,8 @@ Um atendimento é uma estrutura de dados que contém informações gerais sobre 
 ```
 
 #### Rotas para manipulação de dados de atendimentos
+- [POST /queues](post_queues) - Detalhes sobre o significado de cada chave dentro da estrutura de dados.
 - [GET /queues](get_queues)
-- [POST /queues](post_queues)
 - [GET /queues/:uid](get_queuesid)
 - [PUT /queues/:uid](put_queuesid)
 
