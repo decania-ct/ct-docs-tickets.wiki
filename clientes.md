@@ -18,4 +18,11 @@ A seguir, encontra-se no formato JSON a estrutura de dados utilizada para repres
 	}
 ```
 
+#### Rotas com manipulação de dados de clientes
+- [POST /clients/token](post_clientstoken)
+- [GET /clients](get_clients)
+- [POST /clients](post_clients)
+
+
+
 Referência: https://github.com/decania-ct/ct/blob/master/services/tickets/models/client.go
